@@ -1,0 +1,28 @@
+= About =
+
+LuCI was founded in March 2008 as "FFLuCI" as part of the efforts to create a port of the Freifunk-Firmware from OpenWrt Whiterussian to Kamikaze.
+
+The initial reason for this project was the absence of a free, clean, extensible and easily maintainable web user interface for embedded devices. While most similar configuration interfaces make heavy use of the shell-scripting language, LuCI uses the Lua programming language and splits up the interface into logical parts like models and views, uses object-oriented libraries and templating. That ensures a higher performance, smaller installation size, faster runtimes and what is even more important: better maintainability.
+
+Meanwhile LuCI evolved from an MVC-Webframework to a collection of several libraries, applications and user interfaces with general purpose for Lua programmers while the focus still remains on the web user interface which also became an official part of OpenWrt Kamikaze.
+
+LuCI is an open and independent project. Everyone is welcome to contribute. 
+
+== News ==
+
+The LuCI source has been moved to https://github.com/openwrt/luci under the umbrella of the OpenWrt organization.
+
+== Resources ==
+* Get Source Code: [[Download]]
+* Installation: [[Installation|Setup Instructions]]
+* Documentation: [[Documentation|References and HowTos]]
+* <del>Translation Portal: [http://i18n.luci.subsignal.org i18n.luci.subsignal.org]</del>
+* Development Progress: [http://luci.subsignal.org/trac/timeline Trac-Timeline]
+* Mailing List: [http://lists.subsignal.org/mailman/listinfo/luci luci-at-lists.subsignal.org]
+* Bugs and Features: [http://luci.subsignal.org/trac/report/1 Tickets]
+* License: [[License|Open Source Licensing Information]]
+
+== Submitting Tickets ==
+
+You can raise issues on https://github.com/openwrt/luci/issues.
+Please only open LuCI-related tickets there.
