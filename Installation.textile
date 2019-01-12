@@ -19,6 +19,5 @@
 Since opkg-installed services are disabled by default,
 you have to manually enable the web server to launch it on boot:
 
- root@OpenWrt:~# /etc/init.d/uhttpd enable
-
- root@OpenWrt:~# /etc/init.d/uhttpd start
+` root@OpenWrt:~# /etc/init.d/uhttpd enable`
+ `root@OpenWrt:~# /etc/init.d/uhttpd start`
