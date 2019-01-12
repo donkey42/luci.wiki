@@ -1,11 +1,11 @@
 = Installation =
 
 == OpenWrt Feed ==
-# Change to your OpenWRT buildroot
-# Run <tt>./scripts/feeds update</tt>
-# Run <tt>./scripts/feeds install -a -p luci</tt>
-# Type <tt>make menuconfig</tt>
-# You will find all components in the "LuCI" menu
+### ## # ### ## # # Change to your OpenWRT buildroot
+### ## # ### ## # # Run <tt>./scripts/feeds update</tt>
+### ## # ### ## # # Run <tt>./scripts/feeds install -a -p luci</tt>
+### ## # ### ## # # Type <tt>make menuconfig</tt>
+### ## # ### ## # # You will find all components in the "LuCI" menu
 
 == OpenWrt Package Repository (OpenWrt Builds) ==
 * Add the a line like this to your /etc/opkg.conf to enable the openwrt package repository:
